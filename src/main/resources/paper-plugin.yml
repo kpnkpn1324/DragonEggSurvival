@@ -1,0 +1,4 @@
+name: DragonEggSurvival
+version: '1.0-SNAPSHOT'
+main: dragonEggSurvival.FootPrint
+api-version: '1.20'
